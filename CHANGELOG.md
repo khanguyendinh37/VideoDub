@@ -2,6 +2,12 @@
 
 Tải bản mới nhất ở [trang chính](README.md#-tải-về). Cài đè lên bản cũ, mã bản quyền và lịch sử được giữ nguyên.
 
+## 1.4.0
+
+- **Kênh Douyin:** mục Tải theo kênh đọc được trang người dùng Douyin (`douyin.com/user/...`), hiện khoảng 20 video mới nhất.
+- **Tải về máy:** tải hàng loạt video gốc (chưa lồng tiếng) về thư mục bạn chọn, xem tiến độ từng video, mở thư mục ngay trong app.
+- Danh sách video không còn bị mất khi chuyển sang mục khác rồi quay lại.
+
 ## 1.3.1
 
 - Ổn định hơn: khi máy chủ bản quyền tạm thời trục trặc, máy đã kích hoạt vẫn dùng bình thường (tối đa 3 ngày) thay vì bị khoá.
