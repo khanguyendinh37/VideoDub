@@ -10,7 +10,7 @@ Chạy ngay trên máy tính Windows hoặc Mac, không cần biết dựng phim
 [![Tải cho Windows](https://img.shields.io/badge/T%E1%BA%A3i%20cho-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/khanguyendinh37/VideoDub/releases/latest/download/VideoDub-Setup.exe)
 [![Tải cho macOS](https://img.shields.io/badge/T%E1%BA%A3i%20cho-macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/khanguyendinh37/VideoDub/releases/latest/download/VideoDub-macOS.dmg)
 
-> 🆕 **Mới ở bản 1.4:** **Tải theo kênh** đọc được cả **trang người dùng Douyin**, và có nút **Tải về máy** để tải hàng loạt video gốc (chưa lồng tiếng) về thư mục bạn chọn. Từ bản 1.3: dán link kênh / playlist YouTube, trang TikTok hoặc Douyin, chọn video và lồng tiếng **hàng loạt** chỉ với vài cú bấm. [Xem cách dùng ↓](#5-tải-video-theo-kênh--playlist-mới)
+> 🆕 **Mới ở bản 1.5:** **Lấy toàn bộ video của kênh Douyin, Instagram** và (thử nghiệm) Facebook, X, Xiaohongshu, Bilibili — đăng nhập một lần ngay trong app, và nút **Lấy toàn bộ video** cho mọi kênh. Từ bản 1.4: nút **Tải về máy** tải hàng loạt video gốc về thư mục bạn chọn. [Xem cách dùng ↓](#5-tải-video-theo-kênh--playlist-mới)
 
 [Tải về](#-tải-về) · [Cài đặt](#-cài-đặt) · [Kích hoạt](#-kích-hoạt-bản-quyền) · [Hướng dẫn sử dụng](#-hướng-dẫn-sử-dụng) · [Câu hỏi thường gặp](#-câu-hỏi-thường-gặp) · [Có gì mới](CHANGELOG.md)
 
@@ -23,7 +23,7 @@ Chạy ngay trên máy tính Windows hoặc Mac, không cần biết dựng phim
 | | Tính năng | Mô tả |
 |---|---|---|
 | 🌐 | **Tải video từ 10 nền tảng** | YouTube, TikTok, Douyin, Facebook, Instagram, X (Twitter), Bilibili, Xiaohongshu, Vimeo, Twitch — hoặc chọn video có sẵn trong máy |
-| 📺 | **Tải theo kênh & playlist** 🆕 | Dán link kênh / playlist YouTube, trang TikTok hoặc Douyin: app liệt kê video, bạn chọn (hoặc lấy N video mới nhất, lọc theo thời lượng) rồi lồng tiếng cả loạt |
+| 📺 | **Tải theo kênh & playlist** 🆕 | Dán link kênh / playlist YouTube, trang TikTok, Douyin, Instagram (và thử nghiệm: Facebook, X, Xiaohongshu, Bilibili): app liệt kê **toàn bộ** video, bạn chọn (hoặc lấy N video mới nhất, lọc theo thời lượng) rồi lồng tiếng cả loạt |
 | 💾 | **Tải video về máy** 🆕 | Tải hàng loạt video gốc (chưa lồng tiếng) về thư mục bạn chọn, mỗi file đặt theo tên video |
 | 🎧 | **Nghe và chép lời tự động** | AI nhận dạng giọng nói (Whisper) chép lại lời thoại gốc, kể cả tiếng Trung, Nhật, Hàn |
 | 🈯 | **Dịch theo ngữ cảnh** | Dịch miễn phí bằng Google, hoặc dùng AI (Gemini, ChatGPT…) để dịch sát nghĩa cả video |
@@ -40,7 +40,7 @@ Chạy ngay trên máy tính Windows hoặc Mac, không cần biết dựng phim
 
 [![Xem video hướng dẫn](video/poster.jpg)](video/videodub-huong-dan.mp4)
 
-> Bấm vào ảnh để xem video hướng dẫn (khoảng 4 phút). Video này cũng có sẵn trong app, mục **Hướng dẫn**.
+> Bấm vào ảnh để xem video hướng dẫn (khoảng 5 phút rưỡi). Video này cũng có sẵn trong app, mục **Hướng dẫn**.
 
 ---
 
@@ -147,21 +147,43 @@ Trong lúc một video đang lồng tiếng, bạn cứ dán link video khác v�
 
 ### 5. Tải video theo kênh & playlist (mới)
 
-Mục **Tải theo kênh** giúp lồng tiếng **hàng loạt** thay vì dán từng link.
+Mục **Tải theo kênh** giúp làm **cả loạt video** một lúc thay vì dán từng link: lồng tiếng hàng loạt, hoặc tải video gốc về máy.
 
 **Cách 1 — Từ kênh / playlist**
 
-<img src="images/channel-list.jpg" alt="Tải theo kênh: danh sách video của kênh" width="820">
+<img src="images/channel-link.jpg" alt="Dán link kênh rồi bấm Lấy danh sách video" width="820">
 
 1. Vào mục **Tải theo kênh** → tab **Từ kênh / playlist**.
-2. Dán link **kênh YouTube** (ví dụ `https://www.youtube.com/@tenkenh`), **playlist YouTube**, **trang người dùng TikTok** (`https://www.tiktok.com/@nguoidung`) hoặc **trang người dùng Douyin** (`https://www.douyin.com/user/...`) → bấm **Lấy danh sách video**.
-3. App hiện danh sách video kèm ảnh, thời lượng và lượt xem (chỉ đọc thông tin, chưa tải video).
-4. Chọn video muốn làm:
+2. Dán link **kênh YouTube** (ví dụ `https://www.youtube.com/@tenkenh`), **playlist YouTube**, **trang người dùng TikTok** (`https://www.tiktok.com/@nguoidung`), **Douyin** (`https://www.douyin.com/user/...`) hoặc **Instagram** (`https://www.instagram.com/ten/`).
+   Thử nghiệm: trang **Facebook** (`facebook.com/tentrang`), **X** (`x.com/ten`), **Xiaohongshu** (`xiaohongshu.com/user/profile/...`), kênh **Bilibili** (`space.bilibili.com/...`).
+3. **Douyin, Instagram, Facebook, X, Xiaohongshu, Bilibili — đăng nhập một lần để lấy toàn bộ video** (xem mục dưới). YouTube và TikTok bỏ qua bước này.
+4. Bấm **Lấy danh sách video**. App hiện danh sách video kèm ảnh, thời lượng và ngày đăng (chỉ đọc thông tin, chưa tải video).
+
+<img src="images/channel-list.jpg" alt="Danh sách video của kênh" width="820">
+
+5. Kênh nhiều video: bấm **Tải thêm 50 video**, hoặc **Lấy toàn bộ video** để liệt kê hết kênh (kênh lớn mất vài phút; ví dụ một kênh Douyin 1.500 video mất khoảng 2–3 phút). Số video hiện dần trong lúc chờ.
+6. Chọn video muốn làm:
    - Bấm vào từng video để chọn / bỏ chọn, hoặc **Chọn tất cả**.
    - Hoặc gõ số rồi bấm **video mới nhất** để chọn nhanh N video mới nhất.
    - Lọc theo **Thời lượng (phút)** để bỏ video quá ngắn hoặc quá dài.
-5. Ở khung **Cài đặt chung cho các video đã chọn**, chọn ngôn ngữ gốc, ngôn ngữ đích, giọng lồng tiếng, model nhận dạng; bật **Thêm phụ đề** / **Gắn logo** nếu cần (dùng kiểu phụ đề, logo và âm lượng bạn đã lưu).
-6. Bấm **Đưa vào hàng đợi lồng tiếng**. Thanh dưới cùng cho biết số video đã chọn và tổng thời lượng.
+7. Ở khung **Cài đặt chung cho các video đã chọn**, chọn ngôn ngữ gốc, ngôn ngữ đích, giọng lồng tiếng, model nhận dạng; bật **Thêm phụ đề** / **Gắn logo** nếu cần (dùng kiểu phụ đề, logo và âm lượng bạn đã lưu).
+8. Bấm **Đưa vào hàng đợi lồng tiếng**. Thanh dưới cùng cho biết số video đã chọn và tổng thời lượng.
+
+**Đăng nhập trong app (để lấy toàn bộ video của kênh)**
+
+Khi chưa đăng nhập, các trang này chỉ cho xem một phần hoặc chặn hẳn (ví dụ Douyin chỉ cho xem khoảng **20 video mới nhất**, X không cho xem). Để lấy hết, ví dụ với Douyin:
+
+<img src="images/channel-login.jpg" alt="Đăng nhập Douyin trong app" width="820">
+
+1. Dán link kênh Douyin: bên dưới ô link hiện thanh **Chưa đăng nhập Douyin** → bấm **Đăng nhập Douyin**.
+2. App mở một **cửa sổ Chrome riêng** tại douyin.com (máy không có Chrome thì dùng Edge). Đăng nhập như bình thường: **quét mã QR bằng app Douyin** trên điện thoại, hoặc dùng số điện thoại.
+3. Thanh trong app đổi thành **Đã đăng nhập Douyin** → **đóng cửa sổ Chrome đó** rồi bấm **Lấy danh sách video**.
+
+Chỉ cần đăng nhập **một lần**; lần sau app tự dùng lại. App chỉ giữ phiên đăng nhập trong máy bạn, **không biết và không lưu mật khẩu**. Bấm **Đăng xuất** trên thanh đăng nhập để xoá phiên. Nếu sau này app báo chỉ lấy được ít video, phiên đã hết hạn: bấm **Đăng nhập** lần nữa.
+
+Các trang khác làm giống hệt: dán link kênh, bấm **Đăng nhập Instagram / Facebook / X / Xiaohongshu / Bilibili** ở thanh dưới ô link. Đăng nhập xong, app cũng tự lưu cookies của trang đó nên **tải video** từ trang đó cũng được, không cần thêm cookies thủ công.
+
+> ⚠️ Nên dùng **tài khoản phụ**: đọc rất nhiều kênh liên tục có thể khiến trang hạn chế tài khoản.
 
 **Cách 2 — Dán nhiều link**
 
@@ -169,20 +191,18 @@ Mục **Tải theo kênh** giúp lồng tiếng **hàng loạt** thay vì dán t
 
 1. Chọn tab **Dán nhiều link**.
 2. Dán các link video, **mỗi dòng một link**, từ bất kỳ nền tảng nào app hỗ trợ (YouTube, Douyin, TikTok, Facebook, Instagram, X, Bilibili…). App hiện biểu tượng nền tảng cạnh từng link; link trùng được bỏ qua, tối đa 200 link mỗi lần.
-3. Chọn cài đặt chung rồi bấm **Đưa vào hàng đợi lồng tiếng**.
+3. Chọn cài đặt chung rồi bấm **Đưa vào hàng đợi lồng tiếng** (hoặc **Tải về máy**).
 
 **Tải video về máy (không lồng tiếng)**
 
+<img src="images/channel-download.jpg" alt="Tải video gốc về thư mục" width="820">
+
 Ở cả hai cách trên, thanh dưới cùng còn có:
 
-- Nút **📁 thư mục**: chọn nơi lưu video (mặc định `Downloads\VideoDub`, app nhớ cho lần sau).
+- Nút **📁 thư mục**: chọn nơi lưu video (mặc định thư mục `Downloads\VideoDub`, app nhớ cho lần sau).
 - Nút **Tải về máy**: tải lần lượt các video đã chọn về thư mục đó, mỗi file đặt theo tên video (trùng tên thì tự đánh số, không ghi đè). Khung tiến độ cho biết từng video đã xong hay lỗi, có nút **Mở thư mục** và **Dừng**.
 
-> 📌 **Kênh Douyin:** Douyin chỉ cho xem khoảng **20 video mới nhất** của một kênh khi chưa đăng nhập. App sẽ báo rõ khi gặp giới hạn này; muốn làm video cũ hơn, mở video trên Douyin, copy link rồi dán ở tab **Dán nhiều link**. Máy cần có trình duyệt Microsoft Edge (Windows có sẵn) hoặc Google Chrome.
->
-> Danh sách, lựa chọn và tiến độ tải được giữ nguyên khi bạn chuyển sang mục khác rồi quay lại.
-
-> 💡 Các video được xử lý **lần lượt từng video**; bạn xem tiến độ ở trang **Lồng tiếng** và **Lịch sử**, app báo khi mỗi video xong. Video Douyin / TikTok / Facebook / Instagram cần đăng nhập thì thêm **cookies** trước (xem [Câu hỏi thường gặp](#-câu-hỏi-thường-gặp)). Nếu app báo nền tảng từ chối liệt kê kênh, cũng hãy thêm cookies cho nền tảng đó.
+> 💡 Danh sách, lựa chọn và tiến độ tải được giữ nguyên khi bạn chuyển sang mục khác rồi quay lại. Các video lồng tiếng được xử lý **lần lượt từng video**; bạn xem tiến độ ở trang **Lồng tiếng** và **Lịch sử**, app báo khi mỗi video xong. Video Douyin / TikTok / Facebook / Instagram cần đăng nhập để tải thì thêm **cookies** trước (xem [Câu hỏi thường gặp](#-câu-hỏi-thường-gặp)).
 
 ### 6. Cài đặt nâng cao
 

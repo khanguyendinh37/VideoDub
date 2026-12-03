@@ -2,6 +2,14 @@
 
 Tải bản mới nhất ở [trang chính](README.md#-tải-về). Cài đè lên bản cũ, mã bản quyền và lịch sử được giữ nguyên.
 
+## 1.5.0
+
+- **Lấy toàn bộ video kênh Douyin:** đăng nhập Douyin một lần ngay trong app (cửa sổ Chrome riêng, quét mã QR); app không lưu mật khẩu.
+- Nút **Lấy toàn bộ video** liệt kê hết video của kênh / playlist.
+- **Kênh Instagram** (trang `instagram.com/ten/`) và thử nghiệm **Facebook, X, Xiaohongshu**; đăng nhập trong app cho cả Instagram, Facebook, X, Xiaohongshu, Bilibili.
+- Đăng nhập trong app cũng tự lưu cookies, nên tải video từ trang đó không cần thêm cookies thủ công.
+- Mục **Hướng dẫn** trong app có thêm phần Tải theo kênh kèm hình ảnh, video hướng dẫn có thêm các bước mới.
+
 ## 1.4.0
 
 - **Kênh Douyin:** mục Tải theo kênh đọc được trang người dùng Douyin (`douyin.com/user/...`), hiện khoảng 20 video mới nhất.
