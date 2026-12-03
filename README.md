@@ -97,13 +97,15 @@ VideoDub cần **mã bản quyền** để lồng tiếng. Mỗi mã dùng cho *
 
 1. Mở app, màn hình **Kích hoạt** hiện ra.
 2. Dán mã bạn nhận được (dạng `XXXXXX-XXXXXX-XXXXXX-XXXXXX-XXXXXX-V3`) → bấm **Kích hoạt**.
-3. Xong! Xem thời hạn còn lại trong **Cài đặt → License**. App nhắc bạn trước khi hết hạn 7 ngày.
+3. Xong! Xem thời hạn còn lại trong **Cài đặt → License**. App nhắc bạn trước khi hết hạn 7 ngày. **Gia hạn: nhắn Zalo 0925531655.**
 
-**Các gói:** Dùng thử 3 ngày · 1 tháng · 3 tháng · 1 năm · Vĩnh viễn.
+**Các gói:** Dùng thử 3 ngày · 1 tháng · 3 tháng · 1 năm · Vĩnh viễn. Mua mã hoặc gia hạn: **Zalo 0925531655**.
+
+Bản dùng thử dùng đủ tính năng, riêng nút **Tải về máy** (tải hàng loạt video gốc) giới hạn tối đa **10 video**.
 
 **Lưu ý:**
 - Cần có mạng khi kích hoạt. Sau đó app vẫn chạy khi mất mạng tối đa **3 ngày**.
-- Muốn **chuyển sang máy khác**: liên hệ người bán để gỡ máy cũ, rồi nhập lại mã trên máy mới.
+- Muốn **chuyển sang máy khác**: nhắn Zalo 0925531655 để gỡ máy cũ, rồi nhập lại mã trên máy mới.
 - Cập nhật app lên bản mới **không** cần nhập lại mã.
 
 ---
