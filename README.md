@@ -250,9 +250,8 @@ Không. Các thư viện AI mà VideoDub dùng không còn hỗ trợ Mac chip I
 
 Mua bản quyền, gia hạn, chuyển máy hoặc cần hỗ trợ, liên hệ:
 
-- **Zalo / Điện thoại:** _đang cập nhật_
-- **Facebook:** _đang cập nhật_
-
+- **Zalo / Điện thoại:** 0925531655
+- **Facebook:** https://www.facebook.com/profile.php?id=61596276504892
 ---
 
 <div align="center">
