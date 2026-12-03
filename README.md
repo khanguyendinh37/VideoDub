@@ -10,6 +10,8 @@ Chạy ngay trên máy tính Windows hoặc Mac, không cần biết dựng phim
 [![Tải cho Windows](https://img.shields.io/badge/T%E1%BA%A3i%20cho-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/khanguyendinh37/VideoDub/releases/latest/download/VideoDub-Setup.exe)
 [![Tải cho macOS](https://img.shields.io/badge/T%E1%BA%A3i%20cho-macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/khanguyendinh37/VideoDub/releases/latest/download/VideoDub-macOS.dmg)
 
+> 🆕 **Mới ở bản 1.3:** **Tải video theo kênh & playlist** — dán link kênh / playlist YouTube hoặc trang TikTok, chọn video và lồng tiếng **hàng loạt** chỉ với vài cú bấm. [Xem cách dùng ↓](#5-tải-video-theo-kênh--playlist-mới)
+
 [Tải về](#-tải-về) · [Cài đặt](#-cài-đặt) · [Kích hoạt](#-kích-hoạt-bản-quyền) · [Hướng dẫn sử dụng](#-hướng-dẫn-sử-dụng) · [Câu hỏi thường gặp](#-câu-hỏi-thường-gặp) · [Có gì mới](CHANGELOG.md)
 
 </div>
@@ -21,13 +23,14 @@ Chạy ngay trên máy tính Windows hoặc Mac, không cần biết dựng phim
 | | Tính năng | Mô tả |
 |---|---|---|
 | 🌐 | **Tải video từ 10 nền tảng** | YouTube, TikTok, Douyin, Facebook, Instagram, X (Twitter), Bilibili, Xiaohongshu, Vimeo, Twitch — hoặc chọn video có sẵn trong máy |
+| 📺 | **Tải theo kênh & playlist** 🆕 | Dán link kênh / playlist YouTube hoặc trang TikTok: app liệt kê video, bạn chọn (hoặc lấy N video mới nhất, lọc theo thời lượng) rồi lồng tiếng cả loạt |
 | 🎧 | **Nghe và chép lời tự động** | AI nhận dạng giọng nói (Whisper) chép lại lời thoại gốc, kể cả tiếng Trung, Nhật, Hàn |
 | 🈯 | **Dịch theo ngữ cảnh** | Dịch miễn phí bằng Google, hoặc dùng AI (Gemini, ChatGPT…) để dịch sát nghĩa cả video |
 | 🗣️ | **Lồng giọng đọc tự nhiên** | Hơn 70 giọng đọc của Microsoft (Hoài My, Nam Minh…), tự khớp thời gian với lời gốc |
 | 🎵 | **Giữ nguyên nhạc nền** | Tách giọng nói gốc ra khỏi nhạc và tiếng động, chỉ thay phần lời |
 | 💬 | **Phụ đề tiếng Việt** | In phụ đề vào video, chỉnh cỡ chữ, vị trí; che phụ đề cũ có sẵn trong video |
 | 🏷️ | **Gắn logo thương hiệu** | Kéo thả logo ngay trên video xem trước, chỉnh độ mờ và kích thước |
-| 📚 | **Làm hàng loạt** | Lấy cả kênh / playlist hoặc dán nhiều link một lúc, app tự xếp hàng xử lý lần lượt |
+| 📚 | **Dán nhiều link một lúc** 🆕 | Dán tới 200 link từ mọi nền tảng, dùng chung một bộ cài đặt; app tự xếp hàng xử lý lần lượt |
 | 🌗 | **Giao diện sáng / tối** | Giao diện tiếng Việt, gọn gàng theo phong cách iOS |
 
 ---
@@ -141,14 +144,33 @@ VideoDub cần **mã bản quyền** để lồng tiếng. Mỗi mã dùng cho *
 
 Trong lúc một video đang lồng tiếng, bạn cứ dán link video khác và bấm bắt đầu. Các video được xếp hàng và xử lý **lần lượt**; danh sách **Video đang xử lý khác** cho biết tiến độ từng video. App báo khi mỗi video xong.
 
-### 5. Tải theo kênh / Dán nhiều link
+### 5. Tải video theo kênh & playlist (mới)
 
-<img src="images/channel.png" alt="Tải theo kênh" width="820">
+Mục **Tải theo kênh** giúp lồng tiếng **hàng loạt** thay vì dán từng link.
 
-Mục **Tải theo kênh** dùng để lồng tiếng hàng loạt:
+**Cách 1 — Từ kênh / playlist**
 
-- **Từ kênh / playlist:** dán link kênh hoặc playlist YouTube, hoặc trang người dùng TikTok → **Lấy danh sách video** → tick chọn video (lọc được theo thời lượng) → chọn cài đặt chung → đưa vào hàng đợi.
-- **Dán nhiều link:** dán nhiều link video (mỗi dòng một link, nền tảng nào cũng được) để làm cùng một bộ cài đặt.
+<img src="images/channel-list.jpg" alt="Tải theo kênh: danh sách video của kênh" width="820">
+
+1. Vào mục **Tải theo kênh** → tab **Từ kênh / playlist**.
+2. Dán link **kênh YouTube** (ví dụ `https://www.youtube.com/@tenkenh`), **playlist YouTube**, hoặc **trang người dùng TikTok** (`https://www.tiktok.com/@nguoidung`) → bấm **Lấy danh sách video**.
+3. App hiện danh sách video kèm ảnh, thời lượng và lượt xem (chỉ đọc thông tin, chưa tải video).
+4. Chọn video muốn làm:
+   - Bấm vào từng video để chọn / bỏ chọn, hoặc **Chọn tất cả**.
+   - Hoặc gõ số rồi bấm **video mới nhất** để chọn nhanh N video mới nhất.
+   - Lọc theo **Thời lượng (phút)** để bỏ video quá ngắn hoặc quá dài.
+5. Ở khung **Cài đặt chung cho các video đã chọn**, chọn ngôn ngữ gốc, ngôn ngữ đích, giọng lồng tiếng, model nhận dạng; bật **Thêm phụ đề** / **Gắn logo** nếu cần (dùng kiểu phụ đề, logo và âm lượng bạn đã lưu).
+6. Bấm **Đưa vào hàng đợi lồng tiếng**. Thanh dưới cùng cho biết số video đã chọn và tổng thời lượng.
+
+**Cách 2 — Dán nhiều link**
+
+<img src="images/channel-links.jpg" alt="Dán nhiều link video" width="820">
+
+1. Chọn tab **Dán nhiều link**.
+2. Dán các link video, **mỗi dòng một link**, từ bất kỳ nền tảng nào app hỗ trợ (YouTube, Douyin, TikTok, Facebook, Instagram, X, Bilibili…). App hiện biểu tượng nền tảng cạnh từng link; link trùng được bỏ qua, tối đa 200 link mỗi lần.
+3. Chọn cài đặt chung rồi bấm **Đưa vào hàng đợi lồng tiếng**.
+
+> 💡 Các video được xử lý **lần lượt từng video**; bạn xem tiến độ ở trang **Lồng tiếng** và **Lịch sử**, app báo khi mỗi video xong. Video Douyin / TikTok / Facebook / Instagram cần đăng nhập thì thêm **cookies** trước (xem [Câu hỏi thường gặp](#-câu-hỏi-thường-gặp)). Nếu app báo nền tảng từ chối liệt kê kênh, cũng hãy thêm cookies cho nền tảng đó.
 
 ### 6. Cài đặt nâng cao
 
@@ -252,6 +274,7 @@ Mua bản quyền, gia hạn, chuyển máy hoặc cần hỗ trợ, liên hệ:
 
 - **Zalo / Điện thoại:** 0925531655
 - **Facebook:** https://www.facebook.com/profile.php?id=61596276504892
+
 ---
 
 <div align="center">
