@@ -73,7 +73,7 @@ Các link trên luôn là **phiên bản mới nhất**. Xem các phiên bản c
 3. Bấm **Next** → **Install** → **Finish**. Không cần quyền quản trị.
 4. Mở **VideoDub** từ biểu tượng trên Desktop hoặc menu Start.
 
-> Bản giải nén (.zip): bấm chuột phải → **Extract All**, mở thư mục `VideoDub` và chạy `VideoDub.exe`.
+> Bản giải nén (.zip): bấm chuột phải → **Extract All**, mở thư mục `VideoDub` và chạy **`Start-VideoDub.bat`** lần đầu (file này gỡ chặn các file tải từ mạng để app mở được). Những lần sau chạy `VideoDub.exe` hoặc `Start-VideoDub.bat` đều được.
 > Nếu cửa sổ app trắng trơn, cài thêm [Microsoft WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) (bộ cài .exe đã tự làm bước này).
 
 ### macOS
