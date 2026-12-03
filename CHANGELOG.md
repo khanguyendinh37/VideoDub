@@ -1,0 +1,18 @@
+# Có gì mới trong VideoDub
+
+Tải bản mới nhất ở [trang chính](README.md#-tải-về). Cài đè lên bản cũ, mã bản quyền và lịch sử được giữ nguyên.
+
+## 1.3.0
+
+- **Tải theo kênh:** lấy danh sách video của kênh / playlist YouTube hoặc trang TikTok, chọn video và lồng tiếng hàng loạt.
+- **Dán nhiều link:** dán nhiều link video từ mọi nền tảng để làm cùng một bộ cài đặt.
+- **Nhanh hơn với video dài:** sửa lỗi giọng đọc bị từ chối khiến video bị kẹt lâu ở bước tạo giọng; tách nhạc nền và nhận dạng giọng nói nhanh hơn.
+
+## 1.2.0
+
+- Kích hoạt bản quyền theo máy, hiển thị số ngày còn lại và nhắc gia hạn trước 7 ngày.
+- Lồng tiếng video có sẵn trong máy.
+- Logo các nền tảng để dễ nhận biết nguồn video.
+- Giao diện mới phong cách iOS, có chế độ sáng / tối.
+- Video hướng dẫn sử dụng ngay trong app.
+- Gắn logo thương hiệu vào video, làm nhiều video cùng lúc, dịch sát nghĩa hơn.
