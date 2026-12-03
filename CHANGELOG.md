@@ -2,6 +2,10 @@
 
 Tải bản mới nhất ở [trang chính](README.md#-tải-về). Cài đè lên bản cũ, mã bản quyền và lịch sử được giữ nguyên.
 
+## 1.5.1
+
+- **Bản dùng thử:** nút **Tải về máy** tải được tối đa 10 video trong suốt thời gian dùng thử (video tải lỗi không bị tính). Các gói trả phí không giới hạn.
+
 ## 1.5.0
 
 - **Lấy toàn bộ video kênh Douyin:** đăng nhập Douyin một lần ngay trong app (cửa sổ Chrome riêng, quét mã QR); app không lưu mật khẩu.
