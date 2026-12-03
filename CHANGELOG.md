@@ -2,6 +2,12 @@
 
 Tải bản mới nhất ở [trang chính](README.md#-tải-về). Cài đè lên bản cũ, mã bản quyền và lịch sử được giữ nguyên.
 
+## 1.5.3
+
+- Mục **Bảng giá** trong app: các gói, giá và cách mua / gia hạn; xem được cả từ màn hình Kích hoạt.
+- **Gia hạn không cần nhập lại mã:** sau khi được gia hạn, app tự mở lại trong vài phút, hoặc bấm **Kiểm tra lại (đã gia hạn)**.
+- Nhắc rõ hơn: bản dùng thử (còn bao nhiêu ngày, bao nhiêu video tải về máy), cảnh báo trước 24 giờ khi sắp hết thời gian dùng không có mạng.
+
 ## 1.5.2
 
 - **Mở app nhanh hơn, không còn đơ máy:** cửa sổ hiện ngay với màn hình "Đang khởi động"; bấm mở lần nữa chỉ đưa cửa sổ đang mở lên trước, không chạy thêm bản thứ hai.
