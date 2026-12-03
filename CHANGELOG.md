@@ -2,6 +2,12 @@
 
 Tải bản mới nhất ở [trang chính](README.md#-tải-về). Cài đè lên bản cũ, mã bản quyền và lịch sử được giữ nguyên.
 
+## 1.5.2
+
+- **Mở app nhanh hơn, không còn đơ máy:** cửa sổ hiện ngay với màn hình "Đang khởi động"; bấm mở lần nữa chỉ đưa cửa sổ đang mở lên trước, không chạy thêm bản thứ hai.
+- **Cài và gỡ app nhanh hơn:** bản cài nhẹ hơn, ít hơn khoảng 9.500 file.
+- Thông báo hết hạn / dùng thử hiện liên hệ **Zalo 0925531655** để mua hoặc gia hạn.
+
 ## 1.5.1
 
 - **Bản dùng thử:** nút **Tải về máy** tải được tối đa 10 video trong suốt thời gian dùng thử (video tải lỗi không bị tính). Các gói trả phí không giới hạn.
