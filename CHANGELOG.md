@@ -2,6 +2,10 @@
 
 Tải bản mới nhất ở [trang chính](README.md#-tải-về). Cài đè lên bản cũ, mã bản quyền và lịch sử được giữ nguyên.
 
+## 1.3.1
+
+- Ổn định hơn: khi máy chủ bản quyền tạm thời trục trặc, máy đã kích hoạt vẫn dùng bình thường (tối đa 3 ngày) thay vì bị khoá.
+
 ## 1.3.0
 
 - **Tải theo kênh:** lấy danh sách video của kênh / playlist YouTube hoặc trang TikTok, chọn video và lồng tiếng hàng loạt.
