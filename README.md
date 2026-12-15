@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/home.png" alt="VideoDub" width="820">
+<img src="images/home.jpg" alt="VideoDub" width="820">
 
 # VideoDub — Lồng tiếng Việt cho video bằng AI
 
@@ -10,7 +10,7 @@ Chạy ngay trên máy tính Windows hoặc Mac, không cần biết dựng phim
 [![Tải cho Windows](https://img.shields.io/badge/T%E1%BA%A3i%20cho-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/khanguyendinh37/VideoDub/releases/latest/download/VideoDub-Setup.exe)
 [![Tải cho macOS](https://img.shields.io/badge/T%E1%BA%A3i%20cho-macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/khanguyendinh37/VideoDub/releases/latest/download/VideoDub-macOS.dmg)
 
-> 🆕 **Mới ở bản 1.5:** **Lấy toàn bộ video của kênh Douyin, Instagram** và (thử nghiệm) Facebook, X, Xiaohongshu, Bilibili — đăng nhập một lần ngay trong app, và nút **Lấy toàn bộ video** cho mọi kênh. Từ bản 1.4: nút **Tải về máy** tải hàng loạt video gốc về thư mục bạn chọn. [Xem cách dùng ↓](#5-tải-video-theo-kênh--playlist-mới)
+> 🆕 **Mới ở bản 1.6:** **Chuyển văn bản thành giọng nói** (xuất MP3/WAV kèm phụ đề SRT), **clone giọng** của bạn từ 5–10 giây ghi âm, **24 giọng Việt offline** chạy không cần mạng, và **làm mờ nhiều logo, chữ, phụ đề cũ** trong video. [Xem cách dùng ↓](#6-chuyển-văn-bản-thành-giọng-nói-mới)
 
 [Tải về](#-tải-về) · [Cài đặt](#-cài-đặt) · [Kích hoạt](#-kích-hoạt-bản-quyền) · [Hướng dẫn sử dụng](#-hướng-dẫn-sử-dụng) · [Câu hỏi thường gặp](#-câu-hỏi-thường-gặp) · [Có gì mới](CHANGELOG.md)
 
@@ -23,15 +23,18 @@ Chạy ngay trên máy tính Windows hoặc Mac, không cần biết dựng phim
 | | Tính năng | Mô tả |
 |---|---|---|
 | 🌐 | **Tải video từ 10 nền tảng** | YouTube, TikTok, Douyin, Facebook, Instagram, X (Twitter), Bilibili, Xiaohongshu, Vimeo, Twitch — hoặc chọn video có sẵn trong máy |
-| 📺 | **Tải theo kênh & playlist** 🆕 | Dán link kênh / playlist YouTube, trang TikTok, Douyin, Instagram (và thử nghiệm: Facebook, X, Xiaohongshu, Bilibili): app liệt kê **toàn bộ** video, bạn chọn (hoặc lấy N video mới nhất, lọc theo thời lượng) rồi lồng tiếng cả loạt |
-| 💾 | **Tải video về máy** 🆕 | Tải hàng loạt video gốc (chưa lồng tiếng) về thư mục bạn chọn, mỗi file đặt theo tên video |
-| 🎧 | **Nghe và chép lời tự động** | AI nhận dạng giọng nói (Whisper) chép lại lời thoại gốc, kể cả tiếng Trung, Nhật, Hàn |
-| 🈯 | **Dịch theo ngữ cảnh** | Dịch miễn phí bằng Google, hoặc dùng AI (Gemini, ChatGPT…) để dịch sát nghĩa cả video |
-| 🗣️ | **Lồng giọng đọc tự nhiên** | Hơn 70 giọng đọc của Microsoft (Hoài My, Nam Minh…), tự khớp thời gian với lời gốc |
+| 📺 | **Tải theo kênh & playlist** | Dán link kênh / playlist YouTube, trang TikTok, Douyin, Instagram (và thử nghiệm: Facebook, X, Xiaohongshu, Bilibili): app liệt kê **toàn bộ** video, bạn chọn (hoặc lấy N video mới nhất, lọc theo thời lượng) rồi lồng tiếng cả loạt |
+| 💾 | **Tải video về máy** | Tải hàng loạt video gốc (chưa lồng tiếng) về thư mục bạn chọn, mỗi file đặt theo tên video |
+| 🎧 | **Nghe và chép lời tự động** | AI nhận dạng giọng nói (Whisper) chép lại lời thoại gốc, kể cả tiếng Trung, Nhật, Hàn và video nói lẫn nhiều thứ tiếng; máy có card NVIDIA chạy nhanh hơn nhiều lần |
+| 🈯 | **Dịch theo ngữ cảnh** | Dịch miễn phí bằng Google, dùng AI (Gemini, ChatGPT…) để dịch sát nghĩa cả video, hoặc **dịch offline** bằng model AI chạy ngay trên máy |
+| 🗣️ | **Lồng giọng đọc tự nhiên** | Hơn 100 giọng đọc: giọng Microsoft (Hoài My, Nam Minh…) và **24 giọng Việt offline**; mỗi nhân vật một giọng; tự khớp thời gian với lời gốc |
+| 📝 | **Văn bản thành giọng nói** 🆕 | Dán kịch bản, truyện, bài viết (tới 100.000 ký tự), nhận file **MP3 / WAV** kèm phụ đề **SRT** khớp từng câu |
+| 🎙️ | **Clone giọng** 🆕 | Tạo giọng đọc tiếng Việt giống giọng bạn từ 5–10 giây ghi âm; dùng được cả khi lồng tiếng video |
 | 🎵 | **Giữ nguyên nhạc nền** | Tách giọng nói gốc ra khỏi nhạc và tiếng động, chỉ thay phần lời |
-| 💬 | **Phụ đề tiếng Việt** | In phụ đề vào video, chỉnh cỡ chữ, vị trí; che phụ đề cũ có sẵn trong video |
-| 🏷️ | **Gắn logo thương hiệu** | Kéo thả logo ngay trên video xem trước, chỉnh độ mờ và kích thước |
-| 📚 | **Dán nhiều link một lúc** 🆕 | Dán tới 200 link từ mọi nền tảng, dùng chung một bộ cài đặt; app tự xếp hàng xử lý lần lượt |
+| 💬 | **Phụ đề tiếng Việt** | In phụ đề vào video, chỉnh cỡ chữ, màu, nền chữ, vị trí |
+| 🌫️ | **Làm mờ logo, chữ, phụ đề cũ** 🆕 | Kéo bao nhiêu khung mờ cũng được lên logo, watermark, phụ đề có sẵn trong video |
+| 🏷️ | **Gắn logo thương hiệu** | Kéo thả logo ngay trên video xem trước, chỉnh độ mờ, kích thước, bo góc |
+| 📚 | **Dán nhiều link một lúc** | Dán tới 200 link từ mọi nền tảng, dùng chung một bộ cài đặt; app tự xếp hàng xử lý lần lượt |
 | 🌗 | **Giao diện sáng / tối** | Giao diện tiếng Việt, gọn gàng theo phong cách iOS |
 
 ---
@@ -40,7 +43,7 @@ Chạy ngay trên máy tính Windows hoặc Mac, không cần biết dựng phim
 
 [![Xem video hướng dẫn](video/poster.jpg)](video/videodub-huong-dan.mp4)
 
-> Bấm vào ảnh để xem video hướng dẫn (khoảng 5 phút rưỡi). Video này cũng có sẵn trong app, mục **Hướng dẫn**.
+> Bấm vào ảnh để xem video hướng dẫn (khoảng 7 phút rưỡi, có thêm phần tạo giọng nói và clone giọng). Video này cũng có sẵn trong app, mục **Hướng dẫn**.
 
 ---
 
@@ -51,7 +54,7 @@ Chạy ngay trên máy tính Windows hoặc Mac, không cần biết dựng phim
 | Hệ điều hành | Windows 10 hoặc 11 (64-bit) | macOS trên máy **chip Apple** (M1, M2, M3, M4). Mac chip Intel **không** chạy được |
 | RAM | 8 GB (khuyên dùng 16 GB cho video dài trên 20 phút) | 8 GB (khuyên dùng 16 GB) |
 | Ổ cứng trống | khoảng 5 GB (app + model AI + video) | khoảng 5 GB |
-| Mạng | Cần có mạng khi tải video, dịch và tạo giọng đọc | Như Windows |
+| Mạng | Cần có mạng khi tải video và dịch bằng Google / AI trên mạng. Giọng Việt offline, giọng clone và dịch offline chạy không cần mạng | Như Windows |
 
 ---
 
@@ -111,7 +114,7 @@ VideoDub cần **mã bản quyền** để lồng tiếng. Mỗi mã dùng cho *
 
 Mua mã hoặc gia hạn: **Zalo 0925531655**. Gia hạn giữ nguyên mã đang dùng; app tự nhận sau vài phút, không cần nhập lại mã.
 
-Bản dùng thử dùng đủ tính năng, riêng nút **Tải về máy** (tải hàng loạt video gốc) giới hạn tối đa **10 video**.
+Bản dùng thử dùng đủ tính năng, có giới hạn: nút **Tải về máy** tải tối đa **5 video**, hàng đợi lồng tiếng tối đa **5 video**, mục Tải theo kênh hiện **10 video** đầu của kênh.
 
 **Lưu ý:**
 - Cần có mạng khi kích hoạt. Sau đó app vẫn chạy khi mất mạng tối đa **3 ngày**.
@@ -124,40 +127,42 @@ Bản dùng thử dùng đủ tính năng, riêng nút **Tải về máy** (tả
 
 ### 1. Lồng tiếng một video
 
-<img src="images/dubbing.png" alt="Trang Lồng tiếng" width="820">
+<img src="images/dubbing.jpg" alt="Trang Lồng tiếng" width="820">
 
 1. Vào mục **Lồng tiếng**.
 2. **Dán link video** (YouTube, TikTok, Douyin…) rồi bấm **Tải video** — hoặc bấm **Chọn video từ máy** để dùng file có sẵn.
 3. Chọn **Ngôn ngữ gốc** (tiếng trong video), **Ngôn ngữ đích** (thường là Tiếng Việt) và **Giọng lồng tiếng**. Bấm **Nghe thử** để nghe trước giọng đọc.
 4. Video tải xong sẽ hiện ở khung xem trước. Chỉnh phụ đề, logo nếu muốn (xem bên dưới).
 5. Bấm **Bắt đầu lồng tiếng**. Thanh tiến trình cho biết app đang ở bước nào.
-6. Khi xong, bấm **Tải video lồng tiếng** để lưu video về máy.
+6. Khi xong, bấm **Tải video lồng tiếng** để lưu video về máy. Muốn dịch lại và tạo giọng mới, bấm **Lồng tiếng lại** (app dùng lại video và lời thoại đã nghe, không tải lại).
+
+<img src="images/result.jpg" alt="Video đã lồng tiếng xong" width="820">
 
 > ⏱️ Thời gian xử lý trên máy tính phổ thông: video 7 phút mất khoảng 8 phút; video 20 phút khoảng 20–25 phút.
 
-### 2. Phụ đề tiếng Việt và che phụ đề cũ
+### 2. Phụ đề tiếng Việt, làm mờ phụ đề cũ và logo có sẵn
 
-<img src="images/subtitle.jpg" alt="Cài đặt phụ đề" width="820">
+<img src="images/blur.jpg" alt="Làm mờ chữ và logo có sẵn trong video" width="820">
 
-- Bật **Thêm phụ đề** để in phụ đề tiếng Việt vào video.
-- Chỉnh **cỡ chữ** và **vị trí** (Trên / Giữa / Dưới).
-- Video gốc đã có phụ đề tiếng Trung in sẵn? Bật **Video có phụ đề cũ đã in sẵn**, rồi kéo khung che lên đúng chỗ phụ đề cũ ngay trên video xem trước.
+- Bật **Thêm phụ đề** để in phụ đề tiếng Việt vào video. Chỉnh **cỡ chữ**, **màu chữ**, **nền sau chữ** và **vị trí** (Trên / Giữa / Dưới hoặc kéo dòng chữ mẫu trên video).
+- Video gốc đã có phụ đề tiếng Trung in sẵn? Bật **Video có phụ đề cũ đã in sẵn**, bấm **Chỉnh vùng làm mờ**, kéo khung mờ đè lên phụ đề cũ rồi bấm **Xong**.
+- Video có logo, watermark hay chữ của người khác? Bấm **Thêm vùng che chữ/logo** ngay dưới video, kéo khung vàng lên chỗ cần che. Thêm bao nhiêu khung cũng được; **Xóa hết** để bỏ.
 
 ### 3. Gắn logo của bạn
 
 <img src="images/logo.jpg" alt="Gắn logo" width="820">
 
 - Bật **Gắn logo vào video** → chọn file ảnh logo (PNG nền trong suốt là đẹp nhất).
-- **Kéo logo** trên video xem trước để đặt vị trí, **kéo góc khung** để phóng to / thu nhỏ, chỉnh **độ đậm** cho logo mờ hơn.
+- **Kéo logo** trên video xem trước để đặt vị trí, **kéo góc khung** để phóng to / thu nhỏ, chỉnh **độ đậm** cho logo mờ hơn và **bo góc** logo.
 - Logo được nhớ cho những video sau.
 
 ### 4. Làm nhiều video cùng lúc
 
 <img src="images/queue.jpg" alt="Danh sách đang xử lý" width="820">
 
-Trong lúc một video đang lồng tiếng, bạn cứ dán link video khác và bấm bắt đầu. Các video được xếp hàng và xử lý **lần lượt**; danh sách **Video đang xử lý khác** cho biết tiến độ từng video. App báo khi mỗi video xong.
+Trong lúc một video đang lồng tiếng, bấm **Tải video khác** để dán link mới. Các video được xếp hàng và xử lý **lần lượt**; danh sách **Video đang xử lý khác** cho biết tiến độ từng video, có nút **Hủy** từng video hoặc **Hủy tất cả**. Chuông 🔔 báo khi mỗi video xong. Lỡ tắt app giữa chừng: mở lại, các video tự chạy tiếp.
 
-### 5. Tải video theo kênh & playlist (mới)
+### 5. Tải video theo kênh & playlist
 
 Mục **Tải theo kênh** giúp làm **cả loạt video** một lúc thay vì dán từng link: lồng tiếng hàng loạt, hoặc tải video gốc về máy.
 
@@ -216,7 +221,35 @@ Các trang khác làm giống hệt: dán link kênh, bấm **Đăng nhập Inst
 
 > 💡 Danh sách, lựa chọn và tiến độ tải được giữ nguyên khi bạn chuyển sang mục khác rồi quay lại. Các video lồng tiếng được xử lý **lần lượt từng video**; bạn xem tiến độ ở trang **Lồng tiếng** và **Lịch sử**, app báo khi mỗi video xong. Video Douyin / TikTok / Facebook / Instagram cần đăng nhập để tải thì thêm **cookies** trước (xem [Câu hỏi thường gặp](#-câu-hỏi-thường-gặp)).
 
-### 6. Cài đặt nâng cao
+### 6. Chuyển văn bản thành giọng nói (mới)
+
+<img src="images/tts-text.jpg" alt="Dán văn bản, chọn giọng rồi bấm Tạo audio" width="820">
+
+Biến kịch bản, bài viết, truyện thành file giọng đọc để dựng video, làm podcast hay đọc truyện:
+
+1. Mở mục **Tạo giọng nói** ở thanh bên trái, dán văn bản (tối đa 100.000 ký tự). Xuống dòng ở chỗ muốn ngắt đoạn: giữa các đoạn app nghỉ lâu hơn giữa các câu.
+2. Chọn **giọng đọc** (giọng clone của bạn, 24 giọng Việt offline hoặc giọng Microsoft nhiều ngôn ngữ), bấm ▶ để nghe thử. Chỉnh **tốc độ**, **cao độ** nếu cần.
+3. Chọn **MP3** (nhẹ, dùng ở mọi nơi) hoặc **WAV** (không nén, để dựng video) rồi bấm **Tạo audio**.
+4. Xong thì nghe ngay trong app, bấm **MP3 / WAV** để lưu file giọng và **SRT** để lưu phụ đề khớp từng câu. Muốn sửa câu chữ, bấm **Dùng lại**.
+
+<img src="images/tts-result.jpg" alt="Nghe và tải file giọng, phụ đề SRT" width="820">
+
+> 💡 Giọng offline và giọng clone chạy ngay trên máy, không cần mạng. Cần tải **Giọng đọc offline** một lần trong **Cài đặt** (xem [mục 9](#9-cài-đặt-dịch-bằng-ai-giọng-offline-card-nvidia)).
+
+### 7. Clone giọng (mới)
+
+<img src="images/tts-clone.jpg" alt="Tạo giọng clone từ một đoạn ghi âm ngắn" width="820">
+
+Tạo giọng đọc tiếng Việt giống giọng một người từ **5–10 giây ghi âm**. Giọng clone dùng được ở mọi nơi chọn giọng: lồng tiếng video, tải theo kênh và tạo giọng nói từ văn bản.
+
+1. Tải **Giọng đọc offline** trong **Cài đặt** trước (một lần).
+2. Chuẩn bị đoạn ghi âm: một người nói liên tục 5–10 giây, rõ ràng, không nhạc nền, ít tiếng ồn.
+3. Ở cuối trang **Tạo giọng nói**, thẻ **Clone giọng**: nhập tên giọng, chọn giới tính, bấm **Chọn file** (MP3, WAV, M4A hoặc video) hoặc **Ghi âm** bằng micro.
+4. Tích ô xác nhận rồi bấm **Tạo giọng clone** (khoảng 10 giây). Giọng mới hiện trong ô chọn giọng với đuôi **· clone**.
+
+> ⚠️ Chỉ clone giọng của chính bạn hoặc người đã đồng ý. App chỉ lưu đặc trưng giọng nói trong máy bạn, không giữ file ghi âm gốc và không gửi đi đâu.
+
+### 8. Cài đặt nâng cao
 
 <img src="images/advanced.jpg" alt="Cài đặt nâng cao" width="820">
 
@@ -232,20 +265,34 @@ Mở **Cài đặt nâng cao** ngay trên trang Lồng tiếng. Giá trị mặc
 
 Bấm biểu tượng **Lưu** (hình đĩa mềm, *Lưu cài đặt mặc định*) ở góc khung cài đặt để dùng cho các video sau.
 
-### 7. Dịch sát nghĩa hơn bằng AI
+### 9. Cài đặt: dịch bằng AI, giọng offline, card NVIDIA
 
-<img src="images/settings.png" alt="Cài đặt" width="820">
+<img src="images/settings-translation.jpg" alt="Chọn nhà cung cấp dịch AI" width="820">
 
-Mặc định app dịch bằng **Google miễn phí** (dịch từng câu). Để dịch theo ngữ cảnh cả video, tự nhiên hơn:
+**Dịch sát nghĩa hơn bằng AI.** Mặc định app dịch bằng **Google miễn phí** (dịch từng câu). Để dịch theo ngữ cảnh cả video, tự nhiên hơn:
 
 1. Tạo API key **Google Gemini** miễn phí tại [aistudio.google.com/apikey](https://aistudio.google.com/apikey).
 2. Trong app, vào **Cài đặt → Dịch thuật** → chọn **Google Gemini** → dán key → bấm **Kết nối key & tải model** → chọn model → **Lưu cài đặt**.
 
-App cũng hỗ trợ OpenAI (ChatGPT), Anthropic (Claude), OpenRouter, NVIDIA NIM và các dịch vụ tương thích OpenAI.
+App cũng hỗ trợ OpenAI (ChatGPT), Anthropic (Claude), OpenRouter, NVIDIA NIM và các dịch vụ tương thích OpenAI. Khi dịch bằng AI, app hiểu ai nói với ai và có thể **đổi giọng theo nhân vật**.
 
-### 8. Lịch sử
+<img src="images/settings-offline.jpg" alt="Dịch offline trên máy" width="820">
 
-Mục **Lịch sử** lưu mọi video đã làm: xem lại, tải lại video kết quả, hoặc **Thử lại** video bị lỗi (app làm tiếp phần còn thiếu, không làm lại từ đầu).
+**Dịch offline trên máy.** Không có key, AI trên mạng quá tải hoặc mất mạng: cài **Dịch offline trên máy** (app gợi ý model hợp với máy bạn). Khi AI trên mạng lỗi, app tự chuyển sang dịch offline, video vẫn chạy tiếp.
+
+<img src="images/settings-voice.jpg" alt="Tải giọng đọc offline tiếng Việt" width="820">
+
+**Giọng đọc offline (tiếng Việt).** Bấm **Tải giọng offline** ở mục Giọng đọc (khoảng 640 MB, một lần) để có 24 giọng Việt chạy không cần mạng và dùng được clone giọng. Khi giọng Microsoft bị từ chối, app tự đọc thay bằng giọng offline cùng giới tính.
+
+<img src="images/settings-gpu.jpg" alt="Nhận giọng nói bằng card NVIDIA" width="820">
+
+**Máy có card NVIDIA:** cài gói **Nhận giọng nói bằng card NVIDIA** (khoảng 1,2 GB, một lần) để bước nghe lời gốc nhanh hơn nhiều lần. App cũng tự dùng card đồ họa để xuất video khi máy hỗ trợ.
+
+### 10. Lịch sử
+
+<img src="images/history.jpg" alt="Lịch sử và tiến độ" width="820">
+
+Mục **Lịch sử** lưu mọi video đã làm, kể cả video đang chạy (có thanh tiến độ từng bước): xem lại, xem phóng to, tải lại video kết quả, **Lồng tiếng lại** (dịch lại và tạo giọng mới), hoặc **Chạy lại** video bị lỗi (app làm tiếp phần còn thiếu, không làm lại từ đầu).
 
 ---
 
@@ -267,14 +314,24 @@ Cookies hết hạn sau một thời gian; nếu lại không tải được th�
 <details>
 <summary><b>Báo lỗi "Không tạo được … đoạn lồng tiếng"?</b></summary>
 
-Dịch vụ giọng đọc của Microsoft đôi lúc quá tải. Các đoạn đã làm xong vẫn được giữ lại — vào **Lịch sử** và bấm **Thử lại**, app chỉ tạo tiếp các đoạn còn thiếu. Kiểm tra mạng internet nếu lỗi lặp lại nhiều lần.
+Dịch vụ giọng đọc của Microsoft đôi lúc quá tải hoặc bị mạng chặn. Cách khắc phục:
+
+- Tải **Giọng đọc offline** trong **Cài đặt** (một lần): app tự đọc thay các câu bị từ chối bằng giọng Việt offline, hoặc bạn chọn hẳn giọng offline để không cần mạng.
+- Các đoạn đã làm xong vẫn được giữ lại — vào **Lịch sử** và bấm **Chạy lại**, app chỉ tạo tiếp các đoạn còn thiếu.
+</details>
+
+<details>
+<summary><b>Giọng offline và giọng Microsoft khác nhau thế nào?</b></summary>
+
+- **Giọng Microsoft** (Hoài My, Nam Minh…): nhiều ngôn ngữ, cần mạng, đôi lúc bị quá tải.
+- **Giọng Việt offline** (24 giọng) và **giọng clone**: chỉ tiếng Việt, chạy ngay trên máy, không cần mạng, không bị giới hạn. Tải một lần trong **Cài đặt → Giọng đọc offline**.
 </details>
 
 <details>
 <summary><b>Bản dịch chưa đúng ý video?</b></summary>
 
 - Với video tiếng Trung, Nhật, Hàn: mở **Cài đặt nâng cao** và chọn model **Medium** hoặc **Large V3** để app nghe đúng lời gốc hơn.
-- Dùng dịch bằng AI (Gemini miễn phí) như mục [Dịch sát nghĩa hơn](#7-dịch-sát-nghĩa-hơn-bằng-ai).
+- Dùng dịch bằng AI (Gemini miễn phí) như [mục 9](#9-cài-đặt-dịch-bằng-ai-giọng-offline-card-nvidia).
 </details>
 
 <details>
