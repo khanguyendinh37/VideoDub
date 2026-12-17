@@ -102,15 +102,7 @@ VideoDub cần **mã bản quyền** để lồng tiếng. Mỗi mã dùng cho *
 2. Dán mã bạn nhận được (dạng `XXXXXX-XXXXXX-XXXXXX-XXXXXX-XXXXXX-V3`) → bấm **Kích hoạt**.
 3. Xong! Xem thời hạn còn lại trong **Cài đặt → License**. App nhắc bạn trước khi hết hạn 7 ngày. **Gia hạn: nhắn Zalo 0925531655.**
 
-**Bảng giá** (xem đầy đủ trong app, mục **Bảng giá**):
-
-| Gói | Giá |
-|---|---|
-| Dùng thử 3 ngày | Miễn phí |
-| 1 tháng | 199.000đ |
-| 3 tháng | 499.000đ ~~597.000đ~~ (-16% so với mua 3 lần gói tháng) |
-| 1 năm | **1.490.000đ** ~~2.388.000đ~~ (-37% so với mua 12 lần gói tháng) |
-| Vĩnh viễn | **4.990.000đ** ~~10.000.000đ~~ (khuyến mãi đến hết 31/12/2026; sau đó 10.000.000đ) |
+**Các gói và giá:** xem trong app, mục **Bảng giá** (mở được ngay từ màn hình Kích hoạt).
 
 Mua mã hoặc gia hạn: **Zalo 0925531655**. Gia hạn giữ nguyên mã đang dùng; app tự nhận sau vài phút, không cần nhập lại mã.
 
